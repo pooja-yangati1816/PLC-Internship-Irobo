@@ -1,2 +1,10 @@
-# PLC-Internship-Irobo
-PLC internship projects and ladder logic work at IROBO AUTOMATION
+
+# PLC Internship - IROBO AUTOMATION PVT LTD
+
+Internship work related to PLC automation, ladder logic and industrial control systems.
+
+## Status
+Ongoing Internship
+
+## Domain
+Industrial Automation | PLC Programming
